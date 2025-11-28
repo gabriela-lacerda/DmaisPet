@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DmaisPet - Seu Petshop de Confiança</title>
+    <style>
+        /* Reset básico de margens e paddings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Corpo e estrutura geral */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #6a4c9c; /* Roxo */
+            padding: 10px 0;
+            text-align: center;
+            color: #fff;
+        }
+
+        header .logo h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        header nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Seção Hero */
+        #hero {
+            background-color: #fcd34d; /* Amarelo */
+            padding: 60px 0;
+            text-align: center;
+            color: #6a4c9c;
+        }
+
+        #hero .hero-content h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        #hero .hero-content p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        #hero .btn {
+            background-color: #6a4c9c;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* Seções de serviços e produtos */
+        section {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            color: #6a4c9c;
+            margin-bottom: 30px;
+        }
+
+        .service-list, .product-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .service, .product {
+            background-color: #fff;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .service h3, .product h3 {
+            font-size: 24px;
+            color: #6a4c9c;
+        }
+
+        /* Formulário de contato */
+        .contact form {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact form label {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #6a4c9c;
+        }
+
+        .contact form input, .contact form textarea {
+            width: 300px;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .contact form button {
+            background-color: #6a4c9c;
+            color: #fff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact form button:hover {
+            background-color: #4b3b72;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #6a4c9c;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>DmaisPet</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Bem-vindo ao DmaisPet!</h2>
+            <p>O melhor cuidado para o seu melhor amigo.</p>
+            <a href="#contact" class="btn">Entre em contato</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Serviços</h2>
+        <div class="service-list">
+            <div class="service">
+                <h3>Banho e Tosa</h3>
+                <p>Deixe seu pet limpo e cheiroso com nossos serviços de banho e tosa profissional.</p>
+            </div>
+            <div class="service">
+                <h3>Consultas Veterinárias</h3>
+                <p>Consultas rápidas e de qualidade com nossos veterinários especializados.</p>
+            </div>
+            <div class="service">
+                <h3>Pet Shop Completo</h3>
+                <p>Produtos para alimentação, higiene e acessórios para seu pet.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Produtos</h2>
+        <p>Encontre tudo o que seu pet precisa aqui no DmaisPet.</p>
+        <div class="product-list">
+            <div class="product">
+                <h3>Ração Premium</h3>
+                <p>Ofereça uma alimentação de qualidade para o seu pet.</p>
+            </div>
+            <div class="product">
+                <h3>Brinquedos</h3>
+                <p>Brinquedos que garantem a diversão do seu amigo.</p>
+            </div>
+            <div class="product">
+                <h3>Roupinhas e Acessórios</h3>
+                <p>Deixe seu pet ainda mais estiloso com nossas roupinhas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contato</h2>
+        <p>Estamos à disposição para atender você e seu pet!</p>
+        <p><strong>Endereço:</strong> Rua Exemplo, 123, Bairro - Cidade, Estado</p>
+        <p><strong>Telefone:</strong> (11) 1234-5678</p>
+        <p><strong>Email:</strong> contato@dmaispets.com.br</p>
+        <form id="contactForm">
+            <label for="name">Seu Nome</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Seu E-mail</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" required></textarea>
+            
+            <button type="submit" class="btn">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 DmaisPet. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Adiciona o evento de envio do formulário
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Impede o envio do formulário para fins de teste
+
+            alert("Mensagem enviada com sucesso! Entraremos em contato em breve.");
+        });
+    </script>
+</body>
+</html>
